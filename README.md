@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234795-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4795)
 [![Verify Lean 4](https://github.com/sntntHb/very-compressed-hilb-disproof-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/very-compressed-hilb-disproof-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076120.svg)](https://doi.org/10.5281/zenodo.25076120)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) characteristic-free disproof of **Problems #13 and #15** (and resolution of the $r > (n^2 - 1)/3 + 1$, $r(\binom{n}{2} - r) > n^2$ regime of **Problem #14**, Shafarevich's gap) from Joachim Jelisiejew, *Open problems in deformations of Artinian algebras, Hilbert schemes and around* (`arXiv:2307.08777v2`, `ARXM-30168`).
 
